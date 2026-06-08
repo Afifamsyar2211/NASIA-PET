@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="350dp"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#FFFFFF">
+
+        <TextView
+            android:id="@+id/txtDialogTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New Voucher"
+            android:textColor="#899E82"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/etVoucherCode"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Voucher Code (Acronym)"
+            android:paddingHorizontal="16dp"
+            android:background="@drawable/edit_text_dialog_bg"
+            android:layout_marginBottom="12dp"
+            android:textColor="#333333"
+            android:textColorHint="#9E9E9E"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/etVoucherName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Voucher Name"
+            android:paddingHorizontal="16dp"
+            android:background="@drawable/edit_text_dialog_bg"
+            android:layout_marginBottom="12dp"
+            android:textColor="#333333"
+            android:textColorHint="#9E9E9E"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/etDiscountAmount"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Discount Amount"
+            android:inputType="number"
+            android:paddingHorizontal="16dp"
+            android:background="@drawable/edit_text_dialog_bg"
+            android:layout_marginBottom="24dp"
+            android:textColor="#333333"
+            android:textColorHint="#9E9E9E"
+            android:textSize="16sp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Cancel"
+                android:backgroundTint="#F5F5F5"
+                android:textColor="#899E82"
+                android:layout_marginEnd="6dp"
+                android:textAllCaps="false"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Save"
+                android:backgroundTint="#899E82"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="6dp"
+                android:textAllCaps="false"
+                android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

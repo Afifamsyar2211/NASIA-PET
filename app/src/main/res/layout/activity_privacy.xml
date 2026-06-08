@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F9F7">
+
+    <!-- Header -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerPrivacy"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:background="#899E82"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="24dp"
+            android:src="@android:drawable/ic_menu_revert"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@android:color/white"
+            android:rotation="180"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PRIVACY POLICY"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerPrivacy">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center"
+                android:src="@drawable/nasia_logo"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NASIA PET values your privacy and is committed to protecting your personal information.\n\n3.1 Information We Collect\n\nWe may collect the following information:\n\nPersonal details such as name, email address, and contact number\n\nAccount and authentication data\n\nPurchase and rental transaction history\n\nApplication usage data for performance improvement\n\n3.2 How We Use Your Information\n\nCollected information is used to:\n\nCreate and manage user accounts\n\nProcess purchases, rentals, and rewards\n\nSend notifications and updates\n\nImprove application functionality and user experience\n\n3.3 Data Security\n\nUser data is securely stored using Firebase Authentication and Firebase Database services.\n\nReasonable security measures are implemented to prevent unauthorized access or data breaches.\n\n3.4 Data Sharing\n\nNASIA PET does not sell or share personal data with third parties, except when required by law or for system operation purposes.\n\n3.5 User Consent\n\nBy using the NASIA PET application, you consent to the collection and use of your information in accordance with this Privacy Policy."
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4sp"
+                android:justificationMode="inter_word"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:gravity="center"
+                android:text="© 2025 Nasia Pet | Version 1.0"
+                android:textColor="#899E82"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

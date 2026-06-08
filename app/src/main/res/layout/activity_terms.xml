@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F9F7">
+
+    <!-- Header -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerTerms"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:background="#899E82"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="24dp"
+            android:src="@android:drawable/ic_menu_revert"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@android:color/white"
+            android:rotation="180"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TERMS &amp; CONDITIONS"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerTerms">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center"
+                android:src="@drawable/nasia_logo"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="By accessing or using the NASIA PET mobile application, you agree to be bound by the following Terms and Conditions.\n\n2.1 User Accounts\n\nUsers must register with accurate, complete, and up-to-date information.\n\nUsers are responsible for maintaining the confidentiality of their account credentials.\n\nNASIA PET reserves the right to suspend or terminate accounts involved in fraudulent or unauthorized activities.\n\n2.2 Use of the Application\n\nThe application is intended solely for purchasing and renting pets and pet-related products.\n\nUsers agree not to misuse the platform, interfere with system operations, or engage in unlawful activities.\n\n2.3 Purchases and Rentals\n\nAll purchases and rentals are subject to product and pet availability.\n\nPrices, availability, and rental terms may be updated at any time without prior notice.\n\nUsers must comply with all rental conditions, including proper care and timely return of rented pets where applicable.\n\n2.4 Loyalty Rewards\n\nLoyalty points and digital vouchers are earned based on eligible transactions.\n\nRewards are non-transferable and may be subject to expiration or usage limitations.\n\n2.5 Limitation of Liability\n\nNASIA PET shall not be held liable for any indirect, incidental, or consequential damages arising from the use of the application.\n\nUsers acknowledge that pet ownership and rentals involve responsibility and agree to handle pets with proper care."
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4sp"
+                android:justificationMode="inter_word"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:gravity="center"
+                android:text="© 2025 Nasia Pet | Version 1.0"
+                android:textColor="#899E82"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

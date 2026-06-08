@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "523221589124",
+    "project_id": "nasia-ceb87",
+    "storage_bucket": "nasia-ceb87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523221589124:android:000fef67881bcf2ab9b6d1",
+        "android_client_info": {
+          "package_name": "com.example.NASIA"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrSV6r1Cq0vGjz3n7xS7sSufHDg8DY2F4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523221589124:android:6ab2dcbe71c3f1a3b9b6d1",
+        "android_client_info": {
+          "package_name": "com.example.nasia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrSV6r1Cq0vGjz3n7xS7sSufHDg8DY2F4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
